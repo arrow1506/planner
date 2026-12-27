@@ -9,4 +9,4 @@ It's a plain web page with no build step and no server of its own.
 - `own.js` opens the plan and keeps progress in step between devices. Progress is encrypted on the device before it's sent.
 - `sw.js` keeps the planner working offline.
 
-Fonts: Barlow and Barlow Condensed, under the SIL Open Font License (`font-licence.txt`).
+Fonts: Barlow and Barlow Condensed, under the SIL Open Font License. Its text is at the top of `fonts.css`.

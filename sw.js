@@ -1,5 +1,5 @@
 // Keeps the planner working without a connection. The page itself is fetched fresh whenever there is one.
-const V = '25c93551b7', CACHE = 'planner-' + V, FILES = ["fonts.css?v=25c93551b7", "app.css?v=25c93551b7", "own.js?v=25c93551b7", "app.js?v=25c93551b7", "plan.bin?v=25c93551b7", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
+const V = 'c0ceb80d56', CACHE = 'planner-' + V, FILES = ["fonts.css?v=c0ceb80d56", "app.css?v=c0ceb80d56", "own.js?v=c0ceb80d56", "app.js?v=c0ceb80d56", "plan.bin?v=c0ceb80d56", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
 const fits = async r => r.ok && (await r.clone().text()).includes(`data-own="${V}"`);      // is this page the one these files belong to?
 self.addEventListener('install', e => e.waitUntil((async () => {
   const page = await fetch('./', {cache: 'reload'}); if (!await fits(page)) throw new Error('The site is between versions.');      // the browser tries again next time
